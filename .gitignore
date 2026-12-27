@@ -1,6 +1,7 @@
 # Personal files
 personal_info.py
 cache
+/static
 
 # Byte-compiled / optimized / DLL files
 __pycache__/
